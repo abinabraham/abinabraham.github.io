@@ -1,0 +1,164 @@
+%==============================================================
+%  ABIN ABRAHAM — ATS-FRIENDLY RESUME
+%  Optimized for Australia / New Zealand Skilled Migration
+%  Compile with: pdflatex Abin_Abraham_Resume.tex
+%==============================================================
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Packages ----------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+% Using default Computer Modern (built-in, fully ATS-readable)
+\usepackage[margin=1.6cm]{geometry}  % comfortable margins
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{array}
+
+% ---------- Colors ----------
+\definecolor{primary}{RGB}{20,40,80}
+\definecolor{rule}{RGB}{150,150,150}
+
+% ---------- Hyperlink setup ----------
+\hypersetup{
+    colorlinks=true,
+    urlcolor=primary,
+    linkcolor=primary,
+    pdftitle={Abin Abraham - Resume},
+    pdfauthor={Abin Abraham}
+}
+
+% ---------- Remove page numbers ----------
+\pagestyle{empty}
+
+% ---------- Section formatting ----------
+\titleformat{\section}
+    {\large\bfseries\color{primary}}
+    {}{0em}{}[\vspace{2pt}\color{rule}\titlerule\vspace{-4pt}]
+\titlespacing{\section}{0pt}{10pt}{6pt}
+
+% ---------- List spacing ----------
+\setlist[itemize]{leftmargin=1.4em, topsep=2pt, itemsep=1pt, parsep=0pt}
+
+% ---------- Custom commands ----------
+% Job entry: {Title}{Company}{Location}{Dates}
+\newcommand{\job}[4]{%
+    \vspace{4pt}
+    \noindent\textbf{#1} \hfill \textbf{#4}\\
+    \textit{#2} \hfill \textit{#3}\\
+    \vspace{-4pt}
+}
+
+\begin{document}
+
+%==============================================================
+%  HEADER
+%==============================================================
+\begin{center}
+    {\Huge \bfseries \color{primary} Abin Abraham}\\[4pt]
+    {\large Senior Software Engineer \,|\, Backend \& Cloud}\\[6pt]
+    \small
+    Dubai, UAE \,$\bullet$\, +971 54 773 6799 \,$\bullet$\,
+    \href{mailto:abinabrahamcs@gmail.com}{abinabrahamcs@gmail.com}\\[2pt]
+    \href{https://www.linkedin.com/in/abinabrahamcs/}{linkedin.com/in/abinabrahamcs} \,$\bullet$\,
+    \href{https://abinabraham.github.io}{abinabraham.github.io} \,$\bullet$\,
+    \href{https://github.com/abinabraham}{github.com/abinabraham} \,$\bullet$\,
+    \href{https://stackoverflow.com/users/1719925/abin-abraham}{Stack Overflow}
+\end{center}
+
+%==============================================================
+%  PROFESSIONAL SUMMARY
+%==============================================================
+\section{Professional Summary}
+Senior Software Engineer with 11+ years of experience designing and delivering
+scalable backend systems, REST APIs, and cloud-native platforms across the
+Telecom, SaaS, EdTech, AdTech, and Retail domains. Strong expertise in Python,
+FastAPI, Django, PostgreSQL, AWS, Docker, and microservices architecture.
+Proven track record of improving performance and reliability, leading teams, and
+resolving complex production issues in enterprise-scale environments. Hands-on
+experience with AI-powered tools, LLM applications, and RAG-based automation.
+Available as an immediate joiner.
+
+%==============================================================
+%  TECHNICAL SKILLS
+%==============================================================
+\section{Technical Skills}
+\noindent
+\begin{tabular}{@{}>{\bfseries}p{3.2cm} p{13.5cm}@{}}
+Languages      & Python, JavaScript, SQL \\[2pt]
+Frameworks     & FastAPI, Django, Django REST Framework, Flask, ReactJS, Next.js, VueJS \\[2pt]
+Cloud          & AWS (EC2, S3, SQS, SNS, CloudWatch), Heroku \\[2pt]
+DevOps         & Docker, Jenkins, Git, GitLab, CI/CD Pipelines \\[2pt]
+Databases      & PostgreSQL, MySQL, MongoDB, Redis, Couchbase, Elasticsearch \\[2pt]
+Data           & NumPy, Pandas \\[2pt]
+Architecture   & Microservices, Distributed Systems, REST APIs, Scalability, High Availability \\[2pt]
+Testing/Tools  & Pytest, Linux, Agile \\[2pt]
+AI / ML        & LLM, RAG, LangChain, Prompt Engineering, GitHub Copilot, Cursor \\
+\end{tabular}
+
+%==============================================================
+%  PROFESSIONAL EXPERIENCE
+%==============================================================
+\section{Professional Experience}
+
+\job{Senior Backend Developer}{Nesto Group (Management Office LLC)}{Dubai/Sharjah, UAE}{Sep 2022 -- Present}
+\begin{itemize}
+    \item Designed, developed, and maintained scalable backend systems using modern programming languages and frameworks to support enterprise business applications.
+    \item Developed and managed RESTful APIs and web services enabling seamless integration between frontend applications and backend systems.
+    \item Designed and optimized relational and non-relational database schemas, wrote complex queries, and ensured data integrity and performance.
+    \item Implemented security and authentication mechanisms including token-based authentication and encryption to protect application data.
+    \item Integrated third-party services and APIs such as payment gateways, messaging systems, and cloud services.
+    \item Performed testing, debugging, and performance optimization to ensure high availability and reliability of backend services.
+    \item Managed version control (Git), CI/CD pipelines, and cloud-based infrastructure; followed best practices including code reviews and documentation.
+    \item Delivered loyalty platforms including \textit{Inaam}, \textit{Alwafa}, and \textit{Werewards}, and a flyer-creation automation application.
+\end{itemize}
+
+\job{Web Developer / Senior Software Engineer}{Rhinos ME DMCC}{Dubai, UAE}{Apr 2021 -- Sep 2022}
+\begin{itemize}
+    \item Developed business intelligence and data-engineering solutions for enterprise clients including \textit{Audi France}, \textit{Skoda France}, and \textit{Operation Falafel}.
+    \item Built and maintained web applications and data pipelines, focusing on performance and reliability.
+    \item Collaborated with cross-functional teams to translate client requirements into technical specifications and deliverables.
+\end{itemize}
+
+\job{Team Leader}{BEO Software Private Ltd}{Cochin, India}{Apr 2019 -- Jul 2021}
+\begin{itemize}
+    \item Led a development team, taking ownership of project delivery, technical direction, and mentoring.
+    \item Delivered the \textit{BEO Rental Germany} application for ski-accessory rentals and other client projects.
+    \item Carried out assigned responsibilities with determination and sincerity, contributing across the full software development lifecycle.
+\end{itemize}
+
+\job{Programmer Analyst}{Theory Y Technologies (India) Pvt Ltd}{Kochi, India}{Jul 2017 -- Apr 2019}
+\begin{itemize}
+    \item Developed and maintained web and platform applications, including the \textit{Manorama Horizon} education platform and the \textit{QkDoc} doctor-booking platform.
+    \item Analyzed requirements and delivered features as a sincere, hardworking, and keen contributor.
+\end{itemize}
+
+\job{Software Engineer}{RapidValue IT Services Pvt Ltd}{Kochi, India}{Mar 2015 -- Jun 2017}
+\begin{itemize}
+    \item Designed and developed software solutions and e-commerce applications, including \textit{Chocolateness}.
+    \item Contributed to mobile and web application development with consistent performance and conduct.
+\end{itemize}
+
+%==============================================================
+%  KEY PROJECTS
+%==============================================================
+\section{Key Projects}
+\begin{itemize}
+    \item \textbf{AI Document Query Platform (LLM \& RAG):} Built an AI-powered document search platform using Python, FastAPI, LangChain, and vector databases. Developed the upload, ingestion, chunking, embedding, and semantic-retrieval pipeline, and REST APIs for natural-language question answering. Improved answer quality through prompt engineering and retrieval optimization.
+    \item \textbf{Loyalty Platforms (Inaam, Alwafa, Werewards):} Delivered enterprise loyalty applications as data engineer and developer.
+    \item \textbf{Business Intelligence Tools (Audi France, Skoda France, Operation Falafel):} Designed BI and data-engineering solutions for automotive and retail clients.
+    \item \textbf{E-Commerce \& Web Applications:} 24sevenmegastore, Chocolateness, Zain Kuwait corporate website, and the Afkar e-commerce application.
+\end{itemize}
+
+%==============================================================
+%  ADDITIONAL STRENGTHS
+%==============================================================
+\section{Additional Strengths}
+\begin{itemize}
+    \item Strong debugging and production-support skills in enterprise-scale environments.
+    \item Excellent ownership, accountability, and cross-functional collaboration.
+    \item Proven team leadership and mentoring experience.
+\end{itemize}
+
+\end{document}
